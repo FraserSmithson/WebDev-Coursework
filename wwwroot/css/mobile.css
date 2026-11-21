@@ -1,0 +1,17 @@
+header {
+    display:flex;
+    justify-content: space-between;
+    padding:5px;
+    background-color: #0A437c;
+}
+
+#burger > .line{
+    width: 35px;
+    height: 5px;
+    background-color: #f1a93b;
+    margin: 6px 0;
+}
+
+header li{
+    text-decoration: none;
+}
