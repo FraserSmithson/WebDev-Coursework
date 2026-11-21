@@ -12,6 +12,7 @@ header {
     margin: 6px 0;
 }
 
-header li{
-    text-decoration: none;
+header ul li{
+    list-style: none;
+    color: #333333;
 }
