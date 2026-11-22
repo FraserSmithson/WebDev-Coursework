@@ -7,9 +7,10 @@
     <link rel="stylesheet" href="css/mobile.css" />
     <link
         rel="stylesheet"
-        href="../../wwwroot/css/desktop.css"
+        href="css/desktop.css"
         media="only screen and (min-width : 720px)"
     />
+    <script src="js/site.js" defer></script>
 </head>
 <body>
     <header>
@@ -42,10 +43,6 @@
             &copy; 2026 - Kasper_College - <a asp-area="" asp-page="/Privacy">Privacy</a>
         </div>
     </footer>
-
-    <script src="~/lib/jquery/dist/jquery.min.js"></script>
-    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>

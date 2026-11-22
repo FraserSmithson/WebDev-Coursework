@@ -1,8 +1,23 @@
 header {
     display:flex;
+    flex-direction: column;
     justify-content: space-between;
     padding:5px;
     background-color: #0A437c;
+}
+
+#logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: centre;
+    width: 100%;
+}
+
+nav{
+    display: block;
+    overflow: hidden;
+    height: 0px;
+    transition: height 0.5s;
 }
 
 #burger > .line{
