@@ -29,5 +29,9 @@ nav{
 
 header ul li{
     list-style: none;
-    color: #333333;
+    padding: 15px;
+}
+
+a {
+    color: #FFFFFF;
 }
