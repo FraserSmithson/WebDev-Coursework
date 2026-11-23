@@ -1,0 +1,46 @@
+@page
+@model WebDev_Coursework.Pages.CourseInformation.IndexModel
+@{
+    ViewData["Title"] = "Course Information";
+}
+<section>
+    <h1>Course Information</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>CourseID</th>
+                <th>CourseTitle</th>
+                <th>CourseType</th>
+                <th>CourseSummary</th>
+                <th>CourseAwardName</th>
+                <th>UcasCode</th>
+                <th>UcasPoints</th>
+                <th>YearOfEntry</th>
+                <th>ModeOfAttendance</th>
+                <th>StudyLength</th>
+                <th>HasFoundationYear</th>
+                <th>CourseSubject</th>
+                <th>NoLongerRecruiting</th>
+            <tr>
+        </thead>
+        <tbody>
+            @foreach (var course in Model.CourseInformation)
+            {
+                <td>@course.CourseID</td>
+                <td>@course.CourseTitle</td>
+                <td>@course.CourseType</td>
+                <td>@course.CourseSummary</td>
+                <td>@course.CourseAwardName</td>
+                <td>@course.UcasCode</td>
+                <td>@course.UcasPoints</td>
+                <td>@course.YearOfEntry</td>
+                <td>@course.ModeOfAttendance</td>
+                <td>@course.StudyLength</td>
+                <td>@course.HasFoundationYear</td>
+                <td>@course.CourseSubject</td>
+                <td>@course.NoLongerRecruiting</td>
+            }
+        </tbody>
+    </table>
+</section>
