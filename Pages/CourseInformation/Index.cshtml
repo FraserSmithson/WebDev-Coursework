@@ -27,19 +27,21 @@
         <tbody>
             @foreach (var course in Model.CourseInformation)
             {
-                <td>@course.CourseID</td>
-                <td>@course.CourseTitle</td>
-                <td>@course.CourseType</td>
-                <td>@course.CourseSummary</td>
-                <td>@course.CourseAwardName</td>
-                <td>@course.UcasCode</td>
-                <td>@course.UcasPoints</td>
-                <td>@course.YearOfEntry</td>
-                <td>@course.ModeOfAttendance</td>
-                <td>@course.StudyLength</td>
-                <td>@course.HasFoundationYear</td>
-                <td>@course.CourseSubject</td>
-                <td>@course.NoLongerRecruiting</td>
+                <tr>
+                    <td>@course.CourseID</td>
+                    <td>@course.CourseTitle</td>
+                    <td>@course.CourseType</td>
+                    <td>@course.CourseSummary</td>
+                    <td>@course.CourseAwardName</td>
+                    <td>@course.UcasCode</td>
+                    <td>@course.UcasPoints</td>
+                    <td>@course.YearOfEntry</td>
+                    <td>@course.ModeOfAttendance</td>
+                    <td>@course.StudyLength</td>
+                    <td>@course.HasFoundationYear</td>
+                    <td>@course.CourseSubject</td>
+                    <td>@course.NoLongerRecruiting</td>
+                </tr>
             }
         </tbody>
     </table>

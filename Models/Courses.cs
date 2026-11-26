@@ -3,45 +3,46 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace WebDev_Coursework.Models;
 
+[Table("Course_Information")]
 public class Courses
 {
     [Key]
-    [Column("course_id")]
+    [Column("CourseID")]
     public int CourseID {get; set; }
 
-    [Column("course_title")]
+    [Column("CourseTitle")]
     public int CourseTitle {get; set; }
     
-    [Column("course_type")]
+    [Column("CourseType")]
     public int CourseType {get; set; }
 
-    [Column("course_summary")]
+    [Column("CourseSummary")]
     public int CourseSummary {get; set; }
 
-    [Column("course_award_name")]
+    [Column("CourseAwardName")]
     public int CourseAwardName {get; set; }
 
-    [Column("ucas_code")]
-    public int UcasCode {get; set; }
+    [Column("UcasCode")]
+    public int? UcasCode {get; set; }
 
-    [Column("ucas_points")]
-    public int UcasPoints {get; set; }
+    [Column("UcasPoints")]
+    public int? UcasPoints {get; set; }
 
-    [Column("year_of_entry")]
+    [Column("YearOfEntry")]
     public int YearOfEntry {get; set; }
 
-    [Column("mode_of_attendance")]
+    [Column("ModeOfAttendance")]
     public int ModeOfAttendance {get; set; }
 
-    [Column("study_length")]
+    [Column("StudyLength")]
     public int StudyLength {get; set; }
 
-    [Column("has_foundation_year")]
+    [Column("HasFoundationYear")]
     public int HasFoundationYear {get; set; }
 
-    [Column("course_subject")]
+    [Column("CourseSubject")]
     public int CourseSubject {get; set; }
 
-    [Column("no_longer_recruiting")]
+    [Column("NoLongerRecruiting")]
     public int NoLongerRecruiting {get; set; }
 }

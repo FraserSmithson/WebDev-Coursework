@@ -18,6 +18,6 @@ public class IndexModel : PageModel
 
     public async Task OnGetAsync()
     {
-        CourseInformation = await _context.Courses.ToListAsync();
+        CourseInformation = await _context.Course_Information.ToListAsync();
     }
 }

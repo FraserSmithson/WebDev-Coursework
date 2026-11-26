@@ -7,6 +7,6 @@ public class ApplicationDbContext : DbContext
 {
     public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) 
         : base(options) { }
-        
-    public DbSet<course_list> Courses {get; set; } = null!;
+
+    public DbSet<Courses> Course_Information { get; set; } = null!;
 }
