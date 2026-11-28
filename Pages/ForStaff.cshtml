@@ -1,5 +1,5 @@
 @page
-@model IndexModel
+@model WebDev_Coursework.Pages.StaffModel
 @{
     ViewData["Title"] = "For Staff";
 }
@@ -71,7 +71,34 @@
     </div>
 
     <div class = "table">
-
+        @if (Model.StaffInformation.Count == 0)
+        {
+            <p>There are no records of current staff</p>
+        }
+        else
+        {
+            <table>
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Lead Contact</th>
+                        <th>Email</th>
+                        <th>Ext</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach(var staff in Model.StaffInformation)
+                    {
+                        <tr>
+                            <td>@staff.Department</td>
+                            <td>@staff.LeadContact</td>
+                            <td>@staff.Email</td>
+                            <td>@staff.Ext</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
     </div>
 
 </section>
