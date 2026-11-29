@@ -35,3 +35,7 @@ header ul li{
 a {
     color: #FFFFFF;
 }
+
+tbody a{
+    color: #000000;
+}

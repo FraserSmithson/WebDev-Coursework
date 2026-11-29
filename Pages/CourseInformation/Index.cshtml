@@ -6,6 +6,17 @@
 <section>
     <h1>Course Information</h1>
 
+    <form>
+        <div>
+            <input type="text" asp-for="SearchTerm" placeholder="Search for course..." class="search-input" />
+            <button type="submit" class="btn btn-primary">Search</buttom>
+
+            @if (!string.IsNullOrWhiteSpace(Model.SearchTerm))
+            {
+                <a asp-page="/CourseInformation/Index" class = "btn btn-secondary">Clear</a>
+            }
+        </div>
+    </form>
     <table>
         <thead>
             <tr>
@@ -22,13 +33,13 @@
                 <th>HasFoundationYear</th>
                 <th>CourseSubject</th>
                 <th>NoLongerRecruiting</th>
-            <tr>
+            </tr>
         </thead>
         <tbody>
             @foreach (var course in Model.CourseInformation)
             {
                 <tr>
-                    <td>@course.CourseID</td>
+                    <td><a asp-page="/CourseInformation/Details" asp-route-id="@course.CourseID">@course.CourseID</a></td>
                     <td>@course.CourseTitle</td>
                     <td>@course.CourseType</td>
                     <td>@course.CourseSummary</td>

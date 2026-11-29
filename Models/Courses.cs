@@ -11,19 +11,19 @@ public class Courses
     public int CourseID {get; set; }
 
     [Column("CourseTitle")]
-    public int CourseTitle {get; set; }
+    public string CourseTitle {get; set; } = string.Empty;
     
     [Column("CourseType")]
-    public int CourseType {get; set; }
+    public string CourseType {get; set; } = string.Empty;
 
     [Column("CourseSummary")]
-    public int CourseSummary {get; set; }
+    public string CourseSummary {get; set; } = string.Empty;
 
     [Column("CourseAwardName")]
-    public int CourseAwardName {get; set; }
+    public string CourseAwardName {get; set; } = string.Empty;
 
     [Column("UcasCode")]
-    public int? UcasCode {get; set; }
+    public string? UcasCode {get; set; } = string.Empty;
 
     [Column("UcasPoints")]
     public int? UcasPoints {get; set; }
@@ -32,17 +32,17 @@ public class Courses
     public int YearOfEntry {get; set; }
 
     [Column("ModeOfAttendance")]
-    public int ModeOfAttendance {get; set; }
+    public string ModeOfAttendance {get; set; } = string.Empty;
 
     [Column("StudyLength")]
     public int StudyLength {get; set; }
 
     [Column("HasFoundationYear")]
-    public int HasFoundationYear {get; set; }
+    public string HasFoundationYear {get; set; } = string.Empty;
 
     [Column("CourseSubject")]
-    public int CourseSubject {get; set; }
+    public string CourseSubject {get; set; } = string.Empty;
 
     [Column("NoLongerRecruiting")]
-    public int NoLongerRecruiting {get; set; }
+    public string NoLongerRecruiting {get; set; } = string.Empty;
 }
