@@ -2,8 +2,15 @@ header {
     display:flex;
     flex-direction: column;
     justify-content: space-between;
-    padding:5px;
     background-color: #0A437c;
+}
+
+section {
+    background-color: #F5F5F5;
+}
+
+.textBox {
+    background-color: #FFFFFF;
 }
 
 #logo {

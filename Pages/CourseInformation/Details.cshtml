@@ -3,48 +3,48 @@
 @{
     ViewData["Title"] = $"Course Information - {Model.CourseInfo.CourseTitle}";
 }
-
-@if(Model.CourseInfo.NoLongerRecruiting == "1")
-{
-    <div id="not-recruiting">
-        <p>This course is not recruiting for next year</p>
-    </div>
-}
-
-<h1>@Model.CourseInfo.CourseTitle</h1>
-<h2>@Model.CourseInfo.CourseType, @Model.CourseInfo.CourseAwardName</h2>
-
-<p><i>@Model.CourseInfo.CourseSummary</i></p>
-
-<dl>
-    <dt>Year Of Entry</dt>
-    <dd>@Model.CourseInfo.YearOfEntry<dd>
-
-    <dt>Mode of Attendance</dt>
-    <dd>@Model.CourseInfo.ModeOfAttendance<dd>
-
-    <dt>StudyLength</dt>
-    <dd>@Model.CourseInfo.StudyLength<dd>
-
-    <dt>Year Of Entry</dt>
-    <dd>@Model.CourseInfo.YearOfEntry<dd>
-
-    <dt>Has Foundation Year</dt>
-    <dd>
-    @if (Model.CourseInfo.HasFoundationYear == "1")
+<section>
+    @if(Model.CourseInfo.NoLongerRecruiting == "1")
     {
-        
-        <span>This course offers a foundation year</span>
+        <div id="not-recruiting">
+            <p>This course is not recruiting for next year</p>
+        </div>
     }
-    else
-    {
-        <span>This course doesn't offer a foundation year</span>
-    }
-    </dd>
 
-    <dt>Course Subject</dt>
-    <dd>@Model.CourseInfo.CourseSubject<dd>
-</dl>
+    <h1>@Model.CourseInfo.CourseTitle</h1>
+    <h2>@Model.CourseInfo.CourseType, @Model.CourseInfo.CourseAwardName</h2>
 
-<p>
+    <p><i>@Model.CourseInfo.CourseSummary</i></p>
 
+    <dl>
+        <dt>Year Of Entry</dt>
+        <dd>@Model.CourseInfo.YearOfEntry<dd>
+
+        <dt>Mode of Attendance</dt>
+        <dd>@Model.CourseInfo.ModeOfAttendance<dd>
+
+        <dt>StudyLength</dt>
+        <dd>@Model.CourseInfo.StudyLength<dd>
+
+        <dt>Year Of Entry</dt>
+        <dd>@Model.CourseInfo.YearOfEntry<dd>
+
+        <dt>Has Foundation Year</dt>
+        <dd>
+        @if (Model.CourseInfo.HasFoundationYear == "1")
+        {
+            
+            <span>This course offers a foundation year</span>
+        }
+        else
+        {
+            <span>This course doesn't offer a foundation year</span>
+        }
+        </dd>
+
+        <dt>Course Subject</dt>
+        <dd>@Model.CourseInfo.CourseSubject<dd>
+    </dl>
+
+    <p>
+</section>
