@@ -1,4 +1,6 @@
-﻿(() =>
+﻿let currentIndex = 0;
+
+(() =>
     {
     const initNavigationBar = () => 
         {
@@ -61,4 +63,25 @@
         init();
 })();
 
-console.log(document.querySelector("#burger"), document.querySelector("nav"));
+(function(){
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const slides = document.querySelector(".slides");
+}());
+
+const showSlide = (index) => {
+    slides.style.transform = `translateX(-${index*100}%)`;
+}
+
+const nextSlide = () => {
+    currentIndex = (currentIndex+1) % slides.children.length;
+    showSlide(currentIndex);
+}
+
+const prevSlide = () => {
+    currentIndex = (currentIndex - 1 + slides.children.length) % slides.children.length;
+    showSlide(currentIndex);
+}
+
+prevBtn.addEventListener("click", prevSlide);
+nextBtn.addEventListener("click", nextSlide);

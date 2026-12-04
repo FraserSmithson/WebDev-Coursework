@@ -16,6 +16,11 @@ section {
 
 .textBox {
     background-color: #FFFFFF;
+    margin: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    corner-shape: round;
+    
 }
 
 h1 {
@@ -32,7 +37,7 @@ h2 {
     color: #0A437c;
 }
 
-h1 {
+h3 {
     font-size: 20px;
     font-weight: 600;
     line-height: 1.4;
@@ -46,32 +51,6 @@ p {
   color: #333333;  
 }
 
-#logo {
-    display: flex;
-    justify-content: space-between;
-    align-items: centre;
-    width: 100%;
-}
-
-nav{
-    display: block;
-    overflow: hidden;
-    height: 0px;
-    transition: height 0.5s;
-}
-
-#burger > .line{
-    width: 35px;
-    height: 5px;
-    background-color: #f1a93b;
-    margin: 6px 0;
-}
-
-header ul li{
-    list-style: none;
-    padding: 15px;
-}
-
 a {
     color: #FFFFFF;
 }
@@ -83,4 +62,54 @@ tbody a{
 button {
     background-color: #0A437c;
     color: #F5F5F5
+}
+
+nav{
+    display: block;
+    overflow: hidden;
+    height: 0px;
+    transition: height 0.5s;
+}
+
+#logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: centre;
+}
+
+#burger > .line{
+    width: 35px;
+    height: 5px;
+    background-color: #f1a93b;
+    margin: 6px;
+}
+
+header ul li{
+    list-style: none;
+    padding: 10px;
+}
+
+#headerImage{
+    width: 100%;
+}
+
+.slider {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+.slide{
+    width: 100%;
+}
+
+.slide img {
+    min-width: 100%;
+    height: auto;
 }
