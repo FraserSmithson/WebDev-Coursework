@@ -19,8 +19,6 @@ section {
     margin: 10px;
     border-radius: 5px;
     padding: 5px;
-    corner-shape: round;
-    
 }
 
 h1 {
@@ -37,7 +35,7 @@ h2 {
     color: #0A437c;
 }
 
-h3 {
+h3, dt {
     font-size: 20px;
     font-weight: 600;
     line-height: 1.4;
@@ -61,7 +59,24 @@ tbody a{
 
 button {
     background-color: #0A437c;
+    border-radius: 7px;
+    padding: 18px;
     color: #F5F5F5
+}
+
+button :hover {
+    background-color: #073360;
+    scale: 1.02;
+}
+
+button .cta{
+    background-color: #f1a93b;
+    color: #1E293B;
+    font-weight: 600px;
+}
+
+button .cta{
+    background-color: #d98c1f;
 }
 
 nav{
@@ -112,4 +127,14 @@ header ul li{
 .slide img {
     min-width: 100%;
     height: auto;
+}
+
+#not-recruiting{
+    background-color: #ef4444;
+    
+}
+
+#not-recruiting h2{
+    color: #1E293B;
+    text-align: center;
 }
