@@ -1,3 +1,9 @@
+*{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
 body {
     padding: 0px;
     margin: 0px;
@@ -76,6 +82,18 @@ a {
     text-decoration: none;
 }
 
+table, th, td {
+    width: 90%;
+    border: 1px solid;
+    border-collapse: collapse;
+    border-color: #1E293B;
+    text-align: center;
+}
+
+th {
+
+}
+
 tbody a{
     color: #000000;
 }
@@ -113,6 +131,19 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: centre;
+    padding: 5px;
+}
+
+#logo p {
+    margin: 0px;
+    color: #F5F5F5;
+    font-size: 75%;
+}
+
+#logo img {
+    scale: 0.8;
+    border-radius: 15%;
+    padding-bottom: 0px;
 }
 
 #burger > .line{

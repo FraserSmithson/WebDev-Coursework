@@ -23,8 +23,8 @@
 
                 <th>CourseTitle</th>
                 <th>CourseType</th>
-                <th>CourseAwardName</th>
-                <th>NoLongerRecruiting</th>
+                <th>NoLonger
+                Recruiting</th>
             </tr>
         </thead>
         <tbody>
@@ -33,7 +33,6 @@
                 <tr>
                     <td><a asp-page="/CourseInformation/Details" asp-route-id="@course.CourseID">@course.CourseTitle</a></td>
                     <td>@course.CourseType</td>
-                    <td>@course.CourseAwardName</td>
                     <td>@course.NoLongerRecruiting</td>
                 </tr>
             }
