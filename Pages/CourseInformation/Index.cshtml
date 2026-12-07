@@ -20,18 +20,10 @@
     <table>
         <thead>
             <tr>
-                <th>CourseID</th>
+
                 <th>CourseTitle</th>
                 <th>CourseType</th>
-                <th>CourseSummary</th>
                 <th>CourseAwardName</th>
-                <th>UcasCode</th>
-                <th>UcasPoints</th>
-                <th>YearOfEntry</th>
-                <th>ModeOfAttendance</th>
-                <th>StudyLength</th>
-                <th>HasFoundationYear</th>
-                <th>CourseSubject</th>
                 <th>NoLongerRecruiting</th>
             </tr>
         </thead>
@@ -39,18 +31,9 @@
             @foreach (var course in Model.CourseInformation)
             {
                 <tr>
-                    <td><a asp-page="/CourseInformation/Details" asp-route-id="@course.CourseID">@course.CourseID</a></td>
-                    <td>@course.CourseTitle</td>
+                    <td><a asp-page="/CourseInformation/Details" asp-route-id="@course.CourseID">@course.CourseTitle</a></td>
                     <td>@course.CourseType</td>
-                    <td>@course.CourseSummary</td>
                     <td>@course.CourseAwardName</td>
-                    <td>@course.UcasCode</td>
-                    <td>@course.UcasPoints</td>
-                    <td>@course.YearOfEntry</td>
-                    <td>@course.ModeOfAttendance</td>
-                    <td>@course.StudyLength</td>
-                    <td>@course.HasFoundationYear</td>
-                    <td>@course.CourseSubject</td>
                     <td>@course.NoLongerRecruiting</td>
                 </tr>
             }
