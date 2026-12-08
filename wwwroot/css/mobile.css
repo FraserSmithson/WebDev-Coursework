@@ -138,6 +138,11 @@ td a {
     border-radius: 5px;
 }
 
+.staffTable {
+    overflow-x: auto;
+    display: block;
+}
+
 button{
     background-color: #0A437c;
     border-radius: 7px;
