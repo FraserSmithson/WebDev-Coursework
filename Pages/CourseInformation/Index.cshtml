@@ -7,9 +7,9 @@
     <h1>Course Information</h1>
 
     <form>
-        <div>
+        <div id="searchIO">
             <input type="text" asp-for="SearchTerm" placeholder="Search for course..." class="search-input" />
-            <button type="submit" class="btn btn-primary">Search</buttom>
+            <button type="submit" class="btn btn-primary">Search</button>
 
             @if (!string.IsNullOrWhiteSpace(Model.SearchTerm))
             {
@@ -33,7 +33,15 @@
                 <tr>
                     <td><a asp-page="/CourseInformation/Details" asp-route-id="@course.CourseID">@course.CourseTitle</a></td>
                     <td>@course.CourseType</td>
-                    <td>@course.NoLongerRecruiting</td>
+                    @if (course.NoLongerRecruiting == "1")
+                    {
+                        <td class="notRecruiting">Not Recruiting</td>
+                    }
+                    else
+                    {
+                        <td class="isRecruiting">currently Recruiting</td>
+                    }
+                    
                 </tr>
             }
         </tbody>
