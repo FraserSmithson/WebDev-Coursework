@@ -181,7 +181,7 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: centre;
-    padding: 5px;
+    padding: 3px;
 }
 
 #logo p {
@@ -191,9 +191,14 @@ nav{
 }
 
 #logo img {
-    scale: 0.8;
+    scale: 0.6;
     border-radius: 15%;
     padding-bottom: 0px;
+}
+
+#logoText {
+    display: flex;
+    flex-direction: column;
 }
 
 #burger > .line{
