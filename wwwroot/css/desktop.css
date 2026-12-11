@@ -9,6 +9,34 @@ footer {
     padding: 10px;
 }
 
+img {
+    width: 25%;
+}
+
+.textBoxImage {
+    display: flex;
+    flex-direction: row
+}
+
+.textBoxImage img {
+    margin: 15px;
+}
+
+.textBoxText {
+    display: flex;
+    flex-direction: column;
+}
+
+.textBox {
+    display: flex;
+    flex-direction: column;
+}
+
+#homePageTextBox {
+    display: flex;
+    max-width: auto;
+}
+
 footer .column{
     flex-direction: column;
 }
@@ -35,4 +63,37 @@ header ul {
 header ul li {
     padding: 20px;
     border-width: 0px;
+}
+
+.slide img {
+    max-height: 400px;
+}
+
+#searchIO {
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+}
+
+#searchIO button{
+    height: 30px;
+    line-height: 0px;
+    margin-left: 10px;
+}
+
+#searchIO input {
+    height: 35px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    margin-left: 70px;
+}
+
+.btn_btn-secondary{
+    margin: 0px;
+    margin-left: 10px;
+    height: 17px;
+}
+
+table {
+    margin-bottom: 10px;
 }
