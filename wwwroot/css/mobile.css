@@ -24,6 +24,7 @@ header {
 footer {
     color: #F5F5F5;
     background-color: #0A437c;
+    border: 1px solid #0A437c !important;
     backdrop-filter: blur (12px);
     box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }

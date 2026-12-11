@@ -45,6 +45,12 @@ footer .column{
     width: auto;
 }
 
+#logo img {
+    width: 150px;
+    border-radius: 15%;
+    padding-bottom: 0px;
+}
+
 #burger {
     display: none;
 }
